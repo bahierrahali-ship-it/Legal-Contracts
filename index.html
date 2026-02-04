@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمات صياغة العقود القانونية - المغرب</title>
+    <meta name="description" content="خدمات صياغة عقود قانونية احترافية في المغرب - عقود عمل، إيجار، شراكة، وأكثر">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #ffd700;
+        }
+
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            cursor: pointer;
+            z-index: 1000;
+            transition: transform 0.3s;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            animation: fadeInUp 1s ease;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            background: #ffd700;
+            color: #1e3c72;
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.3);
+        }
+
+        .cta-button-secondary {
+            background: white;
+            color: #1e3c72;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        /* Contact Bar */
+        .contact-bar {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #1e3c72;
+            font-weight: 600;
+        }
+
+        .contact-item a {
+            color: #1e3c72;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            color: #2a5298;
+        }
+
+        /* Features Section */
+        .features {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .features h2 {
+            text-align: center;
+            color: #1e3c72;
+            margin-bottom: 3rem;
+            font-size: 2rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 2rem;
+            border-radius: 10px;
+            background: #f8f9fa;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            color: #1e3c72;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Contracts Section */
+        .contracts {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .contracts h2 {
+            text-align: center;
+            color: #1e3c72;
+            margin-bottom: 3rem;
+            font-size: 2rem;
+        }
+
+        .contracts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .contract-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+
+        .contract-card:hover {
+            transform: scale(1.05);
+        }
+
+        .contract-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .contract-card ul {
+            list-style: none;
+            padding-right: 0;
+        }
+
+        .contract-card li {
+            padding: 0.3rem 0;
+            padding-right: 1.5rem;
+            position: relative;
+        }
+
+        .contract-card li:before {
+            content: "✓";
+            position: absolute;
+            right: 0;
+            color: #ffd700;
+            font-weight: bold;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .pricing h2 {
+            text-align: center;
+            color: #1e3c72;
+            margin-bottom: 3rem;
+            font-size: 2rem;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            border: 3px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .pricing-card:hover {
+            border-color: #1e3c72;
+            transform: translateY(-5px);
+        }
+
+        .pricing-card.featured {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .pricing-card h3 {
+            color: #1e3c72;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .pricing-card.featured h3 {
+            color: #ffd700;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 1rem 0;
+            color: #1e3c72;
+        }
+
+        .pricing-card.featured .price {
+            color: white;
+        }
+
+        .price-note {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .pricing-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+
+        .pricing-card.featured .pricing-features li {
+            border-bottom-color: rgba(255,255,255,0.2);
+        }
+
+        /* FAQ Section */
+        .faq {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .faq h2 {
+            text-align: center;
+            color: #1e3c72;
+            margin-bottom: 3rem;
+            font-size: 2rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1.5rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s;
+        }
+
+        .faq-question:hover {
+            background: #e9ecef;
+        }
+
+        .faq-question h3 {
+            color: #1e3c72;
+            font-size: 1.1rem;
+        }
+
+        .faq-answer {
+            padding: 1.5rem;
+            display: none;
+            background: white;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        .faq-toggle {
+            font-size: 1.5rem;
+            color: #1e3c72;
+            transition: transform 0.3s;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        /* Contact Form */
+        .contact-form {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .contact-form h2 {
+            text-align: center;
+            color: #1e3c72;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #1e3c72;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #1e3c72;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .submit-button {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 1rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .submit-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(30, 60, 114, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #ffd700;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Notice Box */
+        .notice-box {
+            background: #fff3cd;
+            border-right: 4px solid #ffc107;
+            padding: 1rem;
+            margin: 2rem 0;
+            border-radius: 5px;
+        }
+
+        .notice-box strong {
+            color: #856404;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                gap: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 2rem 1rem;
+            }
+
+            .features,
+            .contracts,
+            .pricing,
+            .faq,
+            .contact-form {
+                padding: 2rem 1rem;
+            }
+
+            .contact-bar {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .whatsapp-float {
+                left: 20px;
+                bottom: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/212609835688?text=السلام%20عليكم%20أريد%20الاستفسار%20عن%20خدمات%20صياغة%20العقود" class="whatsapp-float" target="_blank" title="تواصل معنا عبر واتساب">
+        📱
+    </a>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                📝 صياغة العقود القانونية
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">الخدمات</a></li>
+                <li><a href="#contracts">أنواع العقود</a></li>
+                <li><a href="#pricing">الأسعار</a></li>
+                <li><a href="#faq">أسئلة شائعة</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>🏛️ خدمات صياغة العقود الاحترافية</h1>
+        <p>نساعدك في صياغة عقود قانونية واضحة ومحكمة تحمي حقوقك وتنظم معاملاتك</p>
+        <p>خدمة سريعة - احترافية - بأسعار مناسبة</p>
+        <div class="cta-buttons">
+            <a href="#contact" class="cta-button">اطلب عقدك الآن</a>
+            <a href="https://wa.me/212609835688?text=السلام%20عليكم%20أريد%20الاستفسار%20عن%20خدمات%20صياغة%20العقود" class="cta-button cta-button-secondary" target="_blank">تواصل عبر واتساب</a>
+        </div>
+    </section>
+
+    <!-- Contact Bar -->
+    <div class="container">
+        <div class="contact-bar">
+            <div class="contact-item">
+                📞 <a href="tel:+212609835688">0609-835688</a>
+            </div>
+            <div class="contact-item">
+                ✉️ <a href="/cdn-cgi/l/email-protection#583a3930313d2a2a3930393431183f35393134763b3735"><span class="__cf_email__" data-cfemail="7210131a1b170000131a131e1b32151f131b1e5c111d1f">[email&#160;protected]</span></a>
+            </div>
+            <div class="contact-item">
+                📱 <a href="https://wa.me/212609835688" target="_blank">واتساب</a>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <section class="features" id="services">
+            <h2>✨ لماذا تختار خدماتنا؟</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>سرعة في التنفيذ</h3>
+                    <p>نسلمك العقد خلال 24-48 ساعة من استلام المعلومات</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>دقة واحترافية</h3>
+                    <p>عقود مصاغة بلغة قانونية سليمة وواضحة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>أسعار تنافسية</h3>
+                    <p>جودة عالية بأسعار في متناول الجميع</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>سرية تامة</h3>
+                    <p>نحافظ على خصوصية معلوماتك بكل احترافية</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✏️</div>
+                    <h3>تعديلات مجانية</h3>
+                    <p>مراجعة وتعديل العقد حتى يناسب احتياجاتك</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>دعم مستمر</h3>
+                    <p>نجيب على استفساراتك حول العقد المُسلّم</p>
+                </div>
+            </div>
+
+            <div class="notice-box">
+                <strong>⚠️ ملاحظة هامة:</strong> نحن نقدم خدمة صياغة العقود فقط، ولا نقدم استشارات قانونية. للاستشارات القانونية، يُرجى الاتصال بمحامٍ مرخص.
+            </div>
+        </section>
+
+        <!-- Contracts Types Section -->
+        <section class="contracts" id="contracts">
+            <h2>📋 أنواع العقود التي نصيغها</h2>
+            <div class="contracts-grid">
+                <div class="contract-card">
+                    <h3>🏢 عقود العمل</h3>
+                    <ul>
+                        <li>عقود العمل الدائم</li>
+                        <li>عقود العمل المؤقت</li>
+                        <li>عقود التدريب</li>
+                        <li>اتفاقيات السرية</li>
+                    </ul>
+                </div>
+                <div class="contract-card">
+                    <h3>🏠 عقود العقار</h3>
+                    <ul>
+                        <li>عقود الإيجار السكني</li>
+                        <li>عقود الإيجار التجاري</li>
+                        <li>عقود البيع العقاري</li>
+                        <li>وعود البيع</li>
+                    </ul>
+                </div>
+                <div class="contract-card">
+                    <h3>🤝 عقود الشراكة</h3>
+                    <ul>
+                        <li>عقود الشراكة التجارية</li>
+                        <li>اتفاقيات التعاون</li>
+                        <li>عقود المساهمة</li>
+                        <li>اتفاقيات التوزيع</li>
+                    </ul>
+                </div>
+                <div class="contract-card">
+                    <h3>💼 عقود الخدمات</h3>
+                    <ul>
+                        <li>عقود تقديم الخدمات</li>
+                        <li>عقود الاستشارات</li>
+                        <li>عقود الصيانة</li>
+                        <li>عقود المقاولات</li>
+                    </ul>
+                </div>
+                <div class="contract-card">
+                    <h3>🛒 عقود البيع والتوريد</h3>
+                    <ul>
+                        <li>عقود بيع البضائع</li>
+                        <li>عقود التوريد</li>
+                        <li>عقود الوكالة التجارية</li>
+                        <li>اتفاقيات الامتياز</li>
+                    </ul>
+                </div>
+                <div class="contract-card">
+                    <h3>📄 عقود أخرى</h3>
+                    <ul>
+                        <li>عقود القرض</li>
+                        <li>عقود الرهن</li>
+                        <li>اتفاقيات التسوية</li>
+                        <li>وكالات خاصة</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing" id="pricing">
+            <h2>💎 باقات الأسعار</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>الباقة الأساسية</h3>
+                    <div class="price">150 درهم</div>
+                    <p class="price-note">للعقود البسيطة</p>
+                    <ul class="pricing-features">
+                        <li>صياغة عقد بسيط</li>
+                        <li>تسليم خلال 48 ساعة</li>
+                        <li>تعديل واحد مجاني</li>
+                        <li>نسخة PDF + Word</li>
+                    </ul>
+                    <a href="#contact" class="cta-button">اطلب الآن</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <h3>⭐ الباقة المتوسطة</h3>
+                    <div class="price">300 درهم</div>
+                    <p class="price-note">الأكثر طلباً</p>
+                    <ul class="pricing-features">
+                        <li>صياغة عقد متوسط التعقيد</li>
+                        <li>تسليم خلال 24-48 ساعة</li>
+                        <li>2-3 تعديلات مجانية</li>
+                        <li>مراجعة شاملة</li>
+                        <li>نسخة PDF + Word</li>
+                        <li>دعم لمدة شهر</li>
+                    </ul>
+                    <a href="#contact" class="cta-button">اطلب الآن</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>الباقة الاحترافية</h3>
+                    <div class="price">600 درهم</div>
+                    <p class="price-note">للعقود المعقدة</p>
+                    <ul class="pricing-features">
+                        <li>صياغة عقود معقدة</li>
+                        <li>تسليم سريع (24 ساعة)</li>
+                        <li>تعديلات غير محدودة</li>
+                        <li>مراجعة دقيقة متعمقة</li>
+                        <li>جميع الصيغ المطلوبة</li>
+                        <li>دعم لمدة 3 أشهر</li>
+                        <li>مراجعة شاملة للعقد</li>
+                    </ul>
+                    <a href="#contact" class="cta-button">اطلب الآن</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq" id="faq">
+            <h2>❓ أسئلة شائعة</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>كيف تتم عملية الطلب؟</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>1. املأ النموذج أدناه أو تواصل معنا عبر واتساب<br>
+                    2. نتواصل معك لتأكيد التفاصيل والسعر<br>
+                    3. بعد الدفع، نبدأ بصياغة العقد<br>
+                    4. نرسل لك العقد للمراجعة<br>
+                    5. نجري التعديلات المطلوبة<br>
+                    6. نسلمك النسخة النهائية</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>ما المعلومات التي أحتاج لتوفيرها؟</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>تختلف حسب نوع العقد، لكن بشكل عام تحتاج:<br>
+                    - معلومات الأطراف (الأسماء، العناوين، أرقام البطاقة)<br>
+                    - موضوع العقد بالتفصيل<br>
+                    - المدة والشروط<br>
+                    - أي شروط خاصة تريد تضمينها</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>هل العقد صالح قانونياً؟</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>نحن نصيغ العقود بلغة قانونية سليمة وفق القوانين المغربية، لكننا لا نقدم استشارات قانونية. ننصح دائماً بمراجعة محامٍ للحالات المعقدة أو عند وجود نزاع.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>كم من الوقت يستغرق إعداد العقد؟</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>- الباقة الأساسية: 48 ساعة<br>
+                    - الباقة الاحترافية: 24 ساعة<br>
+                    - الباقة المميزة: حسب الاتفاق (عادة 24-48 ساعة)</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>كيف يتم الدفع؟</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>نقبل الدفع عبر:<br>
+                    - حوالة بنكية<br>
+                    - CashPlus<br>
+                    - أو نصف المبلغ مقدماً والباقي عند التسليم</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>هل يمكن طلب تعديلات بعد التسليم؟</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>نعم! كل باقة تتضمن عدداً من التعديلات المجانية. إذا احتجت لتعديلات إضافية، يمكننا الاتفاق على سعر إضافي بسيط.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form" id="contact">
+            <h2>📩 اطلب صياغة عقدك الآن</h2>
+            <p style="text-align: center; margin-bottom: 2rem; color: #666;">
+                أو تواصل معنا مباشرة عبر واتساب: <a href="https://wa.me/212609835688" style="color: #25D366; font-weight: bold;">0609-835688</a>
+            </p>
+            <form id="contractForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contractType">نوع العقد المطلوب *</label>
+                    <select id="contractType" name="contractType" required>
+                        <option value="">اختر نوع العقد</option>
+                        <option value="عقد عمل">عقد عمل</option>
+                        <option value="عقد إيجار سكني">عقد إيجار سكني</option>
+                        <option value="عقد إيجار تجاري">عقد إيجار تجاري</option>
+                        <option value="عقد بيع">عقد بيع</option>
+                        <option value="عقد شراكة">عقد شراكة</option>
+                        <option value="عقد خدمات">عقد خدمات</option>
+                        <option value="عقد توريد">عقد توريد</option>
+                        <option value="عقد مقاولة">عقد مقاولة</option>
+                        <option value="آخر">نوع آخر</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="package">الباقة المطلوبة *</label>
+                    <select id="package" name="package" required>
+                        <option value="">اختر الباقة</option>
+                        <option value="أساسية - 150 درهم">أساسية - 150 درهم</option>
+                        <option value="متوسطة - 300 درهم">متوسطة - 300 درهم (موصى بها)</option>
+                        <option value="احترافية - 600 درهم">احترافية - 600 درهم</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="details">تفاصيل العقد والمعلومات المطلوبة *</label>
+                    <textarea id="details" name="details" rows="6" required placeholder="اشرح بالتفصيل ما تحتاجه في العقد: أطراف العقد، الموضوع، المدة، الشروط الخاصة، إلخ..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="deadline">الموعد المطلوب للتسليم</label>
+                    <input type="date" id="deadline" name="deadline">
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">ملاحظات إضافية</label>
+                    <textarea id="notes" name="notes" rows="3" placeholder="أي ملاحظات أو متطلبات خاصة"></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">إرسال الطلب 📤</button>
+            </form>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#home">الرئيسية</a>
+                <a href="#services">الخدمات</a>
+                <a href="#contracts">أنواع العقود</a>
+                <a href="#pricing">الأسعار</a>
+                <a href="#faq">أسئلة شائعة</a>
+                <a href="#contact">اتصل بنا</a>
+            </div>
+            <p style="margin-top: 1rem; opacity: 0.9;">
+                📞 للاستفسار: <a href="tel:+212609835688" style="color: white;">0609-835688</a> | 
+                ✉️ <a href="/cdn-cgi/l/email-protection#0e6c6f66676b7c7c6f666f62674e69636f6762206d6163" style="color: white;"><span class="__cf_email__" data-cfemail="51333039383423233039303d3811363c30383d7f323e3c">[email&#160;protected]</span></a>
+            </p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem; opacity: 0.8;">
+                جميع الحقوق محفوظة © 2026 | خدمات صياغة العقود القانونية - المغرب
+            </p>
+            <p style="margin-top: 0.5rem; font-size: 0.85rem; opacity: 0.7;">
+                نقدم خدمات صياغة العقود فقط - لا نقدم استشارات قانونية
+            </p>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // FAQ Toggle
+        function toggleFAQ(element) {
+            const faqItem = element.parentElement;
+            const wasActive = faqItem.classList.contains('active');
+            
+            // Close all FAQ items
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Open clicked item if it wasn't active
+            if (!wasActive) {
+                faqItem.classList.add('active');
+            }
+        }
+
+        // Form Submission Handler
+        document.getElementById('contractForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                contractType: document.getElementById('contractType').value,
+                package: document.getElementById('package').value,
+                details: document.getElementById('details').value,
+                deadline: document.getElementById('deadline').value,
+                notes: document.getElementById('notes').value
+            };
+
+            // Create WhatsApp message
+            const message = `السلام عليكم، أريد طلب صياغة عقد:%0A%0A` +
+                `📝 الاسم: ${formData.name}%0A` +
+                `📞 الهاتف: ${formData.phone}%0A` +
+                `📧 البريد: ${formData.email}%0A` +
+                `📋 نوع العقد: ${formData.contractType}%0A` +
+                `💎 الباقة: ${formData.package}%0A` +
+                `📅 موعد التسليم: ${formData.deadline || 'حسب المتاح'}%0A%0A` +
+                `📄 التفاصيل:%0A${formData.details}%0A%0A` +
+                `📌 ملاحظات: ${formData.notes || 'لا يوجد'}`;
+
+            // Redirect to WhatsApp
+            window.open(`https://wa.me/212609835688?text=${message}`, '_blank');
+            
+            // Show success message
+            alert('✅ شكراً لك! سيتم تحويلك إلى واتساب لإتمام الطلب.');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+            
